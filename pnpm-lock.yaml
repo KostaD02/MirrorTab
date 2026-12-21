@@ -30,8 +30,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@kostad/brand':
-        specifier: ^1.6.0
-        version: 1.6.0(sass@1.108.2)
+        specifier: ^1.9.0
+        version: 1.9.0(sass@1.108.2)
       '@release-it/conventional-changelog':
         specifier: ^12.0.2
         version: 12.0.2(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.3)(release-it@21.1.2(@types/node@26.6.12))
@@ -920,8 +920,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@kostad/brand@1.6.0':
-    resolution: {integrity: sha512-Q+awv9rYWpARL4Iw6mljfKcIB3SDKpt0shy0zCxc7Mr43qWpWCMRempRyvKJf2+Sn0Iu3/sYbAH9pQHFChxveg==}
+  '@kostad/brand@1.9.0':
+    resolution: {integrity: sha512-47hIQrbOpBvizPKBxKsWpuMsFDjBE/A+MCUpsDI9tWPgJbzivqZTpwvhl3hrC8Fjt2W/qa3SYdTp/TNu7l6WzQ==}
     peerDependencies:
       sass: '>=1.79'
     peerDependenciesMeta:
@@ -4472,7 +4472,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@kostad/brand@1.6.0(sass@1.108.2)':
+  '@kostad/brand@1.9.0(sass@1.108.2)':
     optionalDependencies:
       sass: 1.108.2
 
